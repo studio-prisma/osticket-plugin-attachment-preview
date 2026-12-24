@@ -13,6 +13,8 @@ Versions before 2.0.0 are the upstream plugin [clonemeagain/attachment_preview](
 
 - CI: all GitHub actions pinned to commit SHAs instead of tags; actionlint runs from the shared
   action in `github-config-security-workflow` with checksum check (security workflow v1.2.1).
+- CI: the release workflow sets up Node without the package manager cache, so a poisoned cache
+  cannot reach the release package.
 
 ## [2.0.0] - 2026-10-31
 
