@@ -8,7 +8,7 @@
     "test": "node tests/js/run.js"
   },
   "dependencies": {
-    "dompurify": "3.4.17"
+    "dompurify": "3.5.0"
   },
   "devDependencies": {
     "jquery": "3.7.0",
