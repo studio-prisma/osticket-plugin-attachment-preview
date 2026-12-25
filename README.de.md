@@ -55,7 +55,7 @@ Genau **eine** Instanz betreiben. Eine zweite aktive Instanz wird ignoriert, die
 
 ### HTML-Anhänge
 
-Ist „Inline HTML files" an, wird der Anhang als Text geladen und vor dem Einfügen durch [DOMPurify](https://github.com/cure53/DOMPurify) 3.4.17 geschickt. Übrig bleibt:
+Ist „Inline HTML files" an, wird der Anhang als Text geladen und vor dem Einfügen durch [DOMPurify](https://github.com/cure53/DOMPurify) 3.5.0 geschickt. Übrig bleibt:
 
 - Formatierung (Absätze, Listen, Tabellen, fett/kursiv, Überschriften, Links, Bilder)
 - Links nur auf `http:`, `https:` und `mailto:`, geöffnet im neuen Tab mit `rel="noopener noreferrer nofollow"`

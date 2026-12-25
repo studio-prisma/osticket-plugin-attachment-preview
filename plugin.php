@@ -9,7 +9,7 @@
 
 return [
   'id'          => 'studio-prisma:attachment-preview', # notrans
-  'version'     => '2.0.0',
+  'version'     => '2.0.1',
   'name'        => 'Attachment Preview',
   'author'      => 'studio-prisma (based on the plugin by clonemeagain)',
   'description' => 'Shows attachments (PDF, images, text, mail, audio, video) and optional YouTube/Vimeo players inline in the ticket thread.',

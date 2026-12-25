@@ -9,10 +9,19 @@ Versions before 2.0.0 are the upstream plugin [clonemeagain/attachment_preview](
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-25
+
+### Security
+
+- DOMPurify updated from 3.4.17 to 3.5.0, the sanitizer for inlined HTML attachments. 3.5.0 fixes
+  two advisories against 3.4.17 (GHSA-hrxw-jjj6-2g2j, GHSA-qm7q-q8h9-jg8q). Both concern the option
+  `SAFE_FOR_TEMPLATES`, which this plugin does not set; the update keeps the shipped library free of
+  known advisories.
+
 ### Changed
 
-- CI: all GitHub actions pinned to commit SHAs instead of tags; actionlint runs from the shared
-  action in `github-config-security-workflow` with checksum check (security workflow v1.2.1).
+- CI: all GitHub actions pinned to commit SHAs instead of tags; the shared security workflow
+  (`github-config-security-workflow` v1.4.1) scans every pull request.
 - CI: the release workflow sets up Node without the package manager cache, so a poisoned cache
   cannot reach the release package.
 
@@ -45,5 +54,6 @@ First release of the studio-prisma fork, based on upstream v1.18 (`50bbb30`).
 - HTML mails with two or more attributes on an element were not shown at all, because the old filter threw while removing attributes.
 - Deprecation notice under PHP 8.4 (implicitly nullable parameter), which could print before the headers.
 
-[Unreleased]: https://github.com/studio-prisma/osticket-plugin-attachment-preview/compare/v2.0.0...HEAD
+[Unreleased]: https://github.com/studio-prisma/osticket-plugin-attachment-preview/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/studio-prisma/osticket-plugin-attachment-preview/releases/tag/v2.0.1
 [2.0.0]: https://github.com/studio-prisma/osticket-plugin-attachment-preview/releases/tag/v2.0.0
