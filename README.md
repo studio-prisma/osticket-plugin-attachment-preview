@@ -55,7 +55,7 @@ Run exactly **one** instance. A second enabled instance is ignored (the first on
 
 ### HTML attachments
 
-With "Inline HTML files" on, the attachment is fetched as text and passed through [DOMPurify](https://github.com/cure53/DOMPurify) 3.4.17 before it is inserted. What remains:
+With "Inline HTML files" on, the attachment is fetched as text and passed through [DOMPurify](https://github.com/cure53/DOMPurify) 3.5.0 before it is inserted. What remains:
 
 - Formatting tags (paragraphs, lists, tables, bold/italic, headings, links, images)
 - Links only to `http:`, `https:` and `mailto:`, opened in a new tab with `rel="noopener noreferrer nofollow"`
